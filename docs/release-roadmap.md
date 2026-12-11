@@ -9,6 +9,7 @@ The foundation release introduces the setting, the five acts, and the two event 
 After testing and approval, challenges will be published one at a time in story order.
 
 1. Act I · Vilakku
+   - [A-1 · Sadhya Snapshot](https://github.com/JijoShibu/operation-vilakku/releases/tag/a1-v1.0.0)
 2. Act II · Deepam
 3. Act III · Aashan
 4. Act IV · Nizhal
