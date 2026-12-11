@@ -11,6 +11,7 @@ After testing and approval, challenges will be published one at a time in story 
 1. Act I · Vilakku
    - [A-1 · Sadhya Snapshot](https://github.com/JijoShibu/operation-vilakku/releases/tag/a1-v1.0.0)
    - [A-2 · The Theyyam Handle](https://github.com/JijoShibu/operation-vilakku/releases/tag/a2-v1.0.0)
+   - [A-3 · Vanished Backwater Booking](https://github.com/JijoShibu/operation-vilakku/releases/tag/a3-v1.0.0)
 2. Act II · Deepam
 3. Act III · Aashan
 4. Act IV · Nizhal
