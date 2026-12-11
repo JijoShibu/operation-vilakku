@@ -1,0 +1,19 @@
+# Release roadmap
+
+## Foundation
+
+The foundation release introduces the setting, the five acts, and the two event formats. It includes the [event overview](overview.md), [participant guide](participant-guide.md), and [story script](story-script.md). The first release is for reading and contains no playable challenges.
+
+## Playable releases
+
+After testing and approval, challenges will be published one at a time in story order.
+
+1. Act I · Vilakku
+2. Act II · Deepam
+3. Act III · Aashan
+4. Act IV · Nizhal
+5. Act V · Velicham
+
+Each challenge release will have a player brief and a verified download. The roadmap will link to each release once it is available.
+
+[Back to Operation Vilakku](../README.md)
