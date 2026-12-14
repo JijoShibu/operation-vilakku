@@ -10,6 +10,7 @@ Operation Vilakku is a fictional cybersecurity capture-the-flag event (CTF). Pla
 - [Participant guide](docs/participant-guide.md) explains how to get ready and take part.
 - [Release roadmap](docs/release-roadmap.md) explains how the event material will be published.
 - [Story script](docs/story-script.md) contains the opening briefing and the complete plot. The act scenes and ending are behind spoiler warnings.
+- [Complete story script PDF](docs/Operation-Vilakku-Story-Script.pdf) is the print edition. Pages 2–4 contain story spoilers.
 
 The foundation release contains the event introduction and story. Playable challenges will be released separately.
 
