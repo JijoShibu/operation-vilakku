@@ -17,6 +17,7 @@ After testing and approval, challenges will be published one at a time in story 
 2. Act II · Deepam
    - [B-1 · The Meter Reader](https://github.com/JijoShibu/operation-vilakku/releases/tag/b1-v1.0.0)
    - [B-2 · Janasevanam Kiosk](https://github.com/JijoShibu/operation-vilakku/releases/tag/b2-v1.0.0)
+   - [B-3 · Alankaram Permits](https://github.com/JijoShibu/operation-vilakku/releases/tag/b3-v1.0.0)
 3. Act III · Aashan
 4. Act IV · Nizhal
 5. Act V · Velicham
