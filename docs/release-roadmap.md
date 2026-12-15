@@ -23,6 +23,7 @@ After testing and approval, challenges will be published one at a time in story 
 3. Act III · Aashan
    - [C-1 · Deepam Field Licence](https://github.com/JijoShibu/operation-vilakku/releases/tag/c1-v1.0.0)
    - [C-2 · Chingam Sync](https://github.com/JijoShibu/operation-vilakku/releases/tag/c2-v1.0.0)
+   - [C-3 · The Technician’s App](https://github.com/JijoShibu/operation-vilakku/releases/tag/c3-v1.0.0)
 4. Act IV · Nizhal
 5. Act V · Velicham
 
