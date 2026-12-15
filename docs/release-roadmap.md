@@ -21,6 +21,7 @@ After testing and approval, challenges will be published one at a time in story 
    - [B-4 · Partner Console](https://github.com/JijoShibu/operation-vilakku/releases/tag/b4-v1.0.0)
    - [B-5 · Kollavarsham Reports](https://github.com/JijoShibu/operation-vilakku/releases/tag/b5-v1.0.0)
 3. Act III · Aashan
+   - [C-1 · Deepam Field Licence](https://github.com/JijoShibu/operation-vilakku/releases/tag/c1-v1.0.0)
 4. Act IV · Nizhal
 5. Act V · Velicham
 
