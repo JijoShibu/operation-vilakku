@@ -24,6 +24,8 @@ After testing and approval, challenges will be published one at a time in story 
    - [C-1 · Deepam Field Licence](https://github.com/JijoShibu/operation-vilakku/releases/tag/c1-v1.0.0)
    - [C-2 · Chingam Sync](https://github.com/JijoShibu/operation-vilakku/releases/tag/c2-v1.0.0)
    - [C-3 · The Technician’s App](https://github.com/JijoShibu/operation-vilakku/releases/tag/c3-v1.0.0)
+   - [C-4 · Mudra](https://github.com/JijoShibu/operation-vilakku/releases/tag/c4-v1.0.0)
+   - [C-5 · The Kalari Sequence](https://github.com/JijoShibu/operation-vilakku/releases/tag/c5-v1.0.0)
 4. Act IV · Nizhal
 5. Act V · Velicham
 
