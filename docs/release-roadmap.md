@@ -29,6 +29,7 @@ After testing and approval, challenges will be published one at a time in story 
 4. Act IV · Nizhal
    - [D-1 · The Family Group Forward](https://github.com/JijoShibu/operation-vilakku/releases/tag/d1-v1.0.0)
    - [D-2 · The Akshaya Centre Log](https://github.com/JijoShibu/operation-vilakku/releases/tag/d2-v1.0.0)
+   - [D-3 · The Viral Voice-Note Photo](https://github.com/JijoShibu/operation-vilakku/releases/tag/d3-v1.0.0)
 5. Act V · Velicham
 
 Each challenge release will have a player brief and a verified download. The roadmap will link to each release once it is available.
