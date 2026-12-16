@@ -27,6 +27,7 @@ After testing and approval, challenges will be published one at a time in story 
    - [C-4 · Mudra](https://github.com/JijoShibu/operation-vilakku/releases/tag/c4-v1.0.0)
    - [C-5 · The Kalari Sequence](https://github.com/JijoShibu/operation-vilakku/releases/tag/c5-v1.0.0)
 4. Act IV · Nizhal
+   - [D-1 · The Family Group Forward](https://github.com/JijoShibu/operation-vilakku/releases/tag/d1-v1.0.0)
 5. Act V · Velicham
 
 Each challenge release will have a player brief and a verified download. The roadmap will link to each release once it is available.
