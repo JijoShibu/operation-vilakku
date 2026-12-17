@@ -33,6 +33,7 @@ After testing and approval, challenges will be published one at a time in story 
    - [D-4 · The Meter Phones Home](https://github.com/JijoShibu/operation-vilakku/releases/tag/d4-v1.0.0)
    - [D-5 · The Deleted Deal](https://github.com/JijoShibu/operation-vilakku/releases/tag/d5-v1.0.0)
 5. Act V · Velicham
+   - [E-1 · The Poetry Circle, Again](https://github.com/JijoShibu/operation-vilakku/releases/tag/e1-v1.0.0)
 
 Each challenge release will have a player brief and a verified download. The roadmap will link to each release once it is available.
 
