@@ -37,6 +37,7 @@ After testing and approval, challenges will be published one at a time in story 
    - [E-2 · The Bank SMS](https://github.com/JijoShibu/operation-vilakku/releases/tag/e2-v1.0.0)
    - [E-3 · The Command Key](https://github.com/JijoShibu/operation-vilakku/releases/tag/e3-v1.0.0)
    - [E-4 · The Broker’s Invoice](https://github.com/JijoShibu/operation-vilakku/releases/tag/e4-v1.0.0)
+   - [E-5 · Velicham — The Light](https://github.com/JijoShibu/operation-vilakku/releases/tag/e5-v1.0.0)
 
 Each challenge release will have a player brief and a verified download. The roadmap will link to each release once it is available.
 
