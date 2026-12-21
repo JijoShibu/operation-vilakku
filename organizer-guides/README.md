@@ -9,3 +9,7 @@ The player downloads are the original v1.0.0 challenge releases. Extract the sta
 | Challenge | Player ZIP | Beginner walkthrough | Creator guide |
 | --- | --- | --- | --- |
 | A-1 Sadhya Snapshot | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/a1-v1.0.0/A-1-sadhya-snapshot.zip) | [Walkthrough](act-i/a-1-sadhya-snapshot/WALKTHROUGH.md) | [Creator guide](act-i/a-1-sadhya-snapshot/CREATOR-GUIDE.md) |
+| A-2 The Theyyam Handle | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/a2-v1.0.0/A-2-theyyam-handle.zip) | [Walkthrough](act-i/a-2-theyyam-handle/WALKTHROUGH.md) | [Creator guide](act-i/a-2-theyyam-handle/CREATOR-GUIDE.md) |
+| A-3 Vanished Backwater Booking | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/a3-v1.0.0/A-3-vanished-backwater-booking.zip) | [Walkthrough](act-i/a-3-vanished-backwater-booking/WALKTHROUGH.md) | [Creator guide](act-i/a-3-vanished-backwater-booking/CREATOR-GUIDE.md) |
+| A-4 Bus Stand Recording | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/a4-v1.0.0/A-4-bus-stand-recording.zip) | [Walkthrough](act-i/a-4-bus-stand-recording/WALKTHROUGH.md) | [Creator guide](act-i/a-4-bus-stand-recording/CREATOR-GUIDE.md) |
+| A-5 The Kochi Startup Leak | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/a5-v1.0.0/A-5-kochi-startup-leak.zip) | [Walkthrough](act-i/a-5-kochi-startup-leak/WALKTHROUGH.md) | [Creator guide](act-i/a-5-kochi-startup-leak/CREATOR-GUIDE.md) |
