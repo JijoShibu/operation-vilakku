@@ -15,3 +15,7 @@ Operation Vilakku is a fictional cybersecurity capture-the-flag event (CTF). Pla
 The foundation release contains the event introduction and story. Playable challenges will be released separately.
 
 Operation Vilakku is a work of fiction set in Kerala. The incident, characters, companies, and records were created for the exercise.
+
+## Organizer guides (spoilers)
+
+[Walkthroughs and creator guides](organizer-guides/README.md) cover the published organizer material for this CTF. These documents reveal solutions and flags.
