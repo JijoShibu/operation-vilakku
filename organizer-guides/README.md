@@ -13,3 +13,13 @@ The player downloads are the original v1.0.0 challenge releases. Extract the sta
 | A-3 Vanished Backwater Booking | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/a3-v1.0.0/A-3-vanished-backwater-booking.zip) | [Walkthrough](act-i/a-3-vanished-backwater-booking/WALKTHROUGH.md) | [Creator guide](act-i/a-3-vanished-backwater-booking/CREATOR-GUIDE.md) |
 | A-4 Bus Stand Recording | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/a4-v1.0.0/A-4-bus-stand-recording.zip) | [Walkthrough](act-i/a-4-bus-stand-recording/WALKTHROUGH.md) | [Creator guide](act-i/a-4-bus-stand-recording/CREATOR-GUIDE.md) |
 | A-5 The Kochi Startup Leak | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/a5-v1.0.0/A-5-kochi-startup-leak.zip) | [Walkthrough](act-i/a-5-kochi-startup-leak/WALKTHROUGH.md) | [Creator guide](act-i/a-5-kochi-startup-leak/CREATOR-GUIDE.md) |
+
+## Act II · Deepam
+
+| Challenge | Player ZIP | Beginner walkthrough | Creator guide |
+| --- | --- | --- | --- |
+| B-1 The Meter Reader | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/b1-v1.0.0/B-1-the-meter-reader.zip) | [Walkthrough](act-ii/b-1-the-meter-reader/WALKTHROUGH.md) | [Creator guide](act-ii/b-1-the-meter-reader/CREATOR-GUIDE.md) |
+| B-2 Janasevanam Kiosk | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/b2-v1.0.0/B-2-janasevanam-kiosk.zip) | [Walkthrough](act-ii/b-2-janasevanam-kiosk/WALKTHROUGH.md) | [Creator guide](act-ii/b-2-janasevanam-kiosk/CREATOR-GUIDE.md) |
+| B-3 Alankaram Permits | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/b3-v1.0.0/B-3-alankaram-permits.zip) | [Walkthrough](act-ii/b-3-alankaram-permits/WALKTHROUGH.md) | [Creator guide](act-ii/b-3-alankaram-permits/CREATOR-GUIDE.md) |
+| B-4 Partner Console | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/b4-v1.0.0/B-4-partner-console.zip) | [Walkthrough](act-ii/b-4-partner-console/WALKTHROUGH.md) | [Creator guide](act-ii/b-4-partner-console/CREATOR-GUIDE.md) |
+| B-5 Kollavarsham Reports | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/b5-v1.0.0/B-5-kollavarsham-reports.zip) | [Walkthrough](act-ii/b-5-kollavarsham-reports/WALKTHROUGH.md) | [Creator guide](act-ii/b-5-kollavarsham-reports/CREATOR-GUIDE.md) |
