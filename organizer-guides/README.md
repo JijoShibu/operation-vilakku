@@ -23,3 +23,13 @@ The player downloads are the original v1.0.0 challenge releases. Extract the sta
 | B-3 Alankaram Permits | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/b3-v1.0.0/B-3-alankaram-permits.zip) | [Walkthrough](act-ii/b-3-alankaram-permits/WALKTHROUGH.md) | [Creator guide](act-ii/b-3-alankaram-permits/CREATOR-GUIDE.md) |
 | B-4 Partner Console | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/b4-v1.0.0/B-4-partner-console.zip) | [Walkthrough](act-ii/b-4-partner-console/WALKTHROUGH.md) | [Creator guide](act-ii/b-4-partner-console/CREATOR-GUIDE.md) |
 | B-5 Kollavarsham Reports | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/b5-v1.0.0/B-5-kollavarsham-reports.zip) | [Walkthrough](act-ii/b-5-kollavarsham-reports/WALKTHROUGH.md) | [Creator guide](act-ii/b-5-kollavarsham-reports/CREATOR-GUIDE.md) |
+
+## Act III · Aashan
+
+| Challenge | Player ZIP | Beginner walkthrough | Creator guide |
+| --- | --- | --- | --- |
+| C-1 Deepam Field Licence | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/c1-v1.0.0/C-1-deepam-field-licence.zip) | [Walkthrough](act-iii/c-1-deepam-field-licence/WALKTHROUGH.md) | [Creator guide](act-iii/c-1-deepam-field-licence/CREATOR-GUIDE.md) |
+| C-2 Chingam Sync | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/c2-v1.0.0/C-2-chingam-sync.zip) | [Walkthrough](act-iii/c-2-chingam-sync/WALKTHROUGH.md) | [Creator guide](act-iii/c-2-chingam-sync/CREATOR-GUIDE.md) |
+| C-3 The Technician’s App | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/c3-v1.0.0/C-3-technicians-app.zip) | [Walkthrough](act-iii/c-3-technicians-app/WALKTHROUGH.md) | [Creator guide](act-iii/c-3-technicians-app/CREATOR-GUIDE.md) |
+| C-4 Mudra | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/c4-v1.0.0/C-4-mudra.zip) | [Walkthrough](act-iii/c-4-mudra/WALKTHROUGH.md) | [Creator guide](act-iii/c-4-mudra/CREATOR-GUIDE.md) |
+| C-5 The Kalari Sequence | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/c5-v1.0.0/C-5-kalari-sequence.zip) | [Walkthrough](act-iii/c-5-kalari-sequence/WALKTHROUGH.md) | [Creator guide](act-iii/c-5-kalari-sequence/CREATOR-GUIDE.md) |
