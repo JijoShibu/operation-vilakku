@@ -33,3 +33,13 @@ The player downloads are the original v1.0.0 challenge releases. Extract the sta
 | C-3 The Technician’s App | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/c3-v1.0.0/C-3-technicians-app.zip) | [Walkthrough](act-iii/c-3-technicians-app/WALKTHROUGH.md) | [Creator guide](act-iii/c-3-technicians-app/CREATOR-GUIDE.md) |
 | C-4 Mudra | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/c4-v1.0.0/C-4-mudra.zip) | [Walkthrough](act-iii/c-4-mudra/WALKTHROUGH.md) | [Creator guide](act-iii/c-4-mudra/CREATOR-GUIDE.md) |
 | C-5 The Kalari Sequence | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/c5-v1.0.0/C-5-kalari-sequence.zip) | [Walkthrough](act-iii/c-5-kalari-sequence/WALKTHROUGH.md) | [Creator guide](act-iii/c-5-kalari-sequence/CREATOR-GUIDE.md) |
+
+## Act IV · Nizhal
+
+| Challenge | Player ZIP | Beginner walkthrough | Creator guide |
+| --- | --- | --- | --- |
+| D-1 The Family Group Forward | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/d1-v1.0.0/D-1-family-group-forward.zip) | [Walkthrough](act-iv/d-1-family-group-forward/WALKTHROUGH.md) | [Creator guide](act-iv/d-1-family-group-forward/CREATOR-GUIDE.md) |
+| D-2 The Akshaya Centre Log | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/d2-v1.0.0/D-2-akshaya-centre-log.zip) | [Walkthrough](act-iv/d-2-akshaya-centre-log/WALKTHROUGH.md) | [Creator guide](act-iv/d-2-akshaya-centre-log/CREATOR-GUIDE.md) |
+| D-3 The Viral Voice-Note Photo | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/d3-v1.0.0/D-3-viral-voice-note-photo.zip) | [Walkthrough](act-iv/d-3-viral-voice-note-photo/WALKTHROUGH.md) | [Creator guide](act-iv/d-3-viral-voice-note-photo/CREATOR-GUIDE.md) |
+| D-4 The Meter Phones Home | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/d4-v1.0.0/D-4-meter-phones-home.zip) | [Walkthrough](act-iv/d-4-meter-phones-home/WALKTHROUGH.md) | [Creator guide](act-iv/d-4-meter-phones-home/CREATOR-GUIDE.md) |
+| D-5 The Deleted Deal | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/d5-v1.0.0/D-5-deleted-deal.zip) | [Walkthrough](act-iv/d-5-deleted-deal/WALKTHROUGH.md) | [Creator guide](act-iv/d-5-deleted-deal/CREATOR-GUIDE.md) |
