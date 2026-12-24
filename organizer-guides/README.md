@@ -43,3 +43,13 @@ The player downloads are the original v1.0.0 challenge releases. Extract the sta
 | D-3 The Viral Voice-Note Photo | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/d3-v1.0.0/D-3-viral-voice-note-photo.zip) | [Walkthrough](act-iv/d-3-viral-voice-note-photo/WALKTHROUGH.md) | [Creator guide](act-iv/d-3-viral-voice-note-photo/CREATOR-GUIDE.md) |
 | D-4 The Meter Phones Home | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/d4-v1.0.0/D-4-meter-phones-home.zip) | [Walkthrough](act-iv/d-4-meter-phones-home/WALKTHROUGH.md) | [Creator guide](act-iv/d-4-meter-phones-home/CREATOR-GUIDE.md) |
 | D-5 The Deleted Deal | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/d5-v1.0.0/D-5-deleted-deal.zip) | [Walkthrough](act-iv/d-5-deleted-deal/WALKTHROUGH.md) | [Creator guide](act-iv/d-5-deleted-deal/CREATOR-GUIDE.md) |
+
+## Act V · Velicham
+
+| Challenge | Player ZIP | Beginner walkthrough | Creator guide |
+| --- | --- | --- | --- |
+| E-1 The Poetry Circle, Again | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/e1-v1.0.0/E-1-poetry-circle-again.zip) | [Walkthrough](act-v/e-1-poetry-circle-again/WALKTHROUGH.md) | [Creator guide](act-v/e-1-poetry-circle-again/CREATOR-GUIDE.md) |
+| E-2 The Bank SMS | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/e2-v1.0.0/E-2-bank-sms.zip) | [Walkthrough](act-v/e-2-bank-sms/WALKTHROUGH.md) | [Creator guide](act-v/e-2-bank-sms/CREATOR-GUIDE.md) |
+| E-3 The Command Key | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/e3-v1.0.0/E-3-command-key.zip) | [Walkthrough](act-v/e-3-command-key/WALKTHROUGH.md) | [Creator guide](act-v/e-3-command-key/CREATOR-GUIDE.md) |
+| E-4 The Broker’s Invoice | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/e4-v1.0.0/E-4-brokers-invoice.zip) | [Walkthrough](act-v/e-4-brokers-invoice/WALKTHROUGH.md) | [Creator guide](act-v/e-4-brokers-invoice/CREATOR-GUIDE.md) |
+| E-5 Velicham — The Light | [Download](https://github.com/JijoShibu/operation-vilakku/releases/download/e5-v1.0.0/E-5-velicham-the-light.zip) | [Walkthrough](act-v/e-5-velicham-the-light/WALKTHROUGH.md) | [Creator guide](act-v/e-5-velicham-the-light/CREATOR-GUIDE.md) |
