@@ -79,10 +79,10 @@ Put `flag{jinja_curly_braces_run}` only in IR-044. Keep the brief, register, and
 
 ## 6. Package the player files
 
-Check the thirteen entries below. From `12-kollavarsham-reports` in PowerShell, run:
+Check the thirteen entries below. In a fresh copy of `12-kollavarsham-reports`, use PowerShell to create `B-5-kollavarsham-reports.zip`. Keep the downloaded original in a separate folder.
 
 ```powershell
-Compress-Archive -Path '.\player-files\*' -DestinationPath '.\B-5-kollavarsham-reports-blind-playtest.zip' -Force
+Compress-Archive -Path '.\player-files\*' -DestinationPath '.\B-5-kollavarsham-reports.zip'
 ```
 
 ```text

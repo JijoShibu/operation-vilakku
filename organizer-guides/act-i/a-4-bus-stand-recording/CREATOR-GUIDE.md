@@ -29,6 +29,6 @@ Run these in a fresh build copy. A different font or library version can change 
 
 ## Package the challenge
 
-ZIP the contents of `player-files/` as `A-4-bus-stand-blind-playtest.zip`. Put `START-HERE.html` at the ZIP root. The player inventory is `START-HERE.html`, `busstand.wav`, and `timetable/index.html`.
+In a fresh folder, ZIP the contents of `player-files/` as `A-4-bus-stand-recording.zip`. Put `START-HERE.html` at the ZIP root. The player inventory is `START-HERE.html`, `busstand.wav`, and `timetable/index.html`.
 
 Extract the ZIP into a new folder, disconnect the network, and follow the [beginner walkthrough](WALKTHROUGH.md). Confirm the final answer is `flag{route_5b_alappuzha}`. Check the local organizer run sheet for the next human test.

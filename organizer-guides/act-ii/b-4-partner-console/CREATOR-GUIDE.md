@@ -19,6 +19,6 @@ Make an empty challenge folder with `player-files/` and `organizer-files/`. Put 
 
 ## Package the challenge
 
-ZIP the contents of `player-files/` as `B-4-partner-console-blind-playtest.zip`. Put `START-HERE.html` at the ZIP root. The player inventory is `START-HERE.html`, `access.html`, `receipts.html`, `exports.html`, `calendar.html`, `assets/site.css`, and the four `maps/ex-*.html` files.
+In a fresh folder, ZIP the contents of `player-files/` as `B-4-partner-console.zip`. Put `START-HERE.html` at the ZIP root. The player inventory is `START-HERE.html`, `access.html`, `receipts.html`, `exports.html`, `calendar.html`, `assets/site.css`, and the four `maps/ex-*.html` files.
 
 Extract the ZIP into a new folder, disconnect the network, and follow the [beginner walkthrough](WALKTHROUGH.md). Confirm the final answer is `flag{jwt_none_means_nobody}`. Check the local organizer run sheet for the next human test.

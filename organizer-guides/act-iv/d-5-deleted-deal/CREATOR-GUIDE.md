@@ -14,9 +14,13 @@ D-5 is the last case in Act IV. It connects D-4’s outbound batch **NZ04-005** 
 2. Put `build.py` (local reference file), `verify.py` (local reference file) and the `brief.html` (local reference file) in **organizer-files**. The build script contains the complete schema and fixture data.
 3. Run the build into a scratch folder when comparing releases. The output includes **player-files** and the player ZIP.
 
+Use a fresh `scratch-build` folder for this check. The local build may use a test filename. The published player ZIP is `D-5-deleted-deal.zip`.
+
 ```powershell
 python ./organizer-files/build.py --out ./scratch-build
-python ./organizer-files/verify.py ./scratch-build/D-5-deleted-deal-blind-playtest.zip
+$zips = @(Get-ChildItem -LiteralPath ./scratch-build -File -Filter '*.zip')
+if ($zips.Count -ne 1) { throw 'Expected one player ZIP in scratch-build.' }
+python ./organizer-files/verify.py $zips[0].FullName
 ```
 
 Omit **--out** to build in the challenge folder. A rebuild can produce different WAL salts, checksums and ZIP hashes. Keep the published package and update its organizer run sheet if you replace it. The delivered package was built and verified with SQLite 3.53.1.

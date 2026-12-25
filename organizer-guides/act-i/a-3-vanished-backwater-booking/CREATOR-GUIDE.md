@@ -19,6 +19,6 @@ Make an empty challenge folder with `player-files/` and `organizer-files/`. Put 
 
 ## Package the challenge
 
-ZIP the contents of `player-files/` as `A-3-vanished-backwater-booking-blind-playtest.zip`. Put `START-HERE.html` at the ZIP root. The player inventory is `START-HERE.html`, `archive.html`, `assets/archive.js`, `assets/site.css`, the three `current/` pages, and the four `captures/` pages.
+In a fresh folder, ZIP the contents of `player-files/` as `A-3-vanished-backwater-booking.zip`. Put `START-HERE.html` at the ZIP root. The player inventory is `START-HERE.html`, `archive.html`, `assets/archive.js`, `assets/site.css`, the three `current/` pages, and the four `captures/` pages.
 
 Extract the ZIP into a new folder, disconnect the network, and follow the [beginner walkthrough](WALKTHROUGH.md). Confirm the final answer is `flag{kettuvallam_refund_2026}`. Check the local organizer run sheet for the next human test.

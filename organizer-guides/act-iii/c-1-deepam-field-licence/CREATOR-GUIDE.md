@@ -61,10 +61,14 @@ The script compiles the C and assembly at `-O0`, preserves symbols and links a s
 
 ## 6. Verify before sharing
 
+Run these checks in a clean build folder with just one C-1 ZIP. The wildcard also matches the local test filename.
+
 ```bash
 python3 organizer-files/verify.py
-sha256sum C-1-deepam-field-licence-blind-playtest.zip
+sha256sum C-1-deepam-field-licence*.zip
 ```
+
+For the published ZIP `C-1-deepam-field-licence.zip`, run `sha256sum C-1-deepam-field-licence.zip` in your download folder. Compare the result with the [player README](../../../challenges/act-iii/c-1-deepam-field-licence/README.md). A rebuild can have a different hash.
 
 The `verify.py` (local reference file) checks the ZIP against the player folder, checks ELF64 and x86-64 headers and named functions, checks for plaintext spoilers, and runs 13 CLI scenarios on a clean extraction. Independently inspect `check_key` using the [walkthrough](WALKTHROUGH.md), play the solve once from the ZIP, and open both HTML pages in a browser with networking disabled. Check that the slip link, return link, styling and keyboard focus work at both desktop and narrow widths.
 

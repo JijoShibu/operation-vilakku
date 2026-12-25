@@ -40,11 +40,15 @@ Merge the routine entries, decoys, and target session. Sort by local timestamp a
 
 From the challenge folder, run these commands. Use `python3` or `py -3` for the launcher installed on your computer.
 
+Use a fresh `review-build` folder for this check. The local build may use a test filename. The published player ZIP is `D-2-akshaya-centre-log.zip`.
+
 ```powershell
 python .\organizer-files\build.py
 python .\organizer-files\verify.py
 python .\organizer-files\build.py --output .\review-build
-python .\organizer-files\verify.py .\review-build\D-2-akshaya-centre-log-blind-playtest.zip
+$zips = @(Get-ChildItem -LiteralPath ./review-build -File -Filter '*.zip')
+if ($zips.Count -ne 1) { throw 'Expected one player ZIP in review-build.' }
+python ./organizer-files/verify.py $zips[0].FullName
 ```
 
 ## 6. Check the release candidate
