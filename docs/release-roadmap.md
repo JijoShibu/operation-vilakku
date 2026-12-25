@@ -2,11 +2,11 @@
 
 ## Foundation
 
-The foundation release introduces the setting, the five acts, and the two event formats. It includes the [event overview](overview.md), [participant guide](participant-guide.md), and [story script](story-script.md). The first release is for reading and contains no playable challenges.
+[Foundation v0.1.0](https://github.com/JijoShibu/operation-vilakku/releases/tag/v0.1.0) introduced the setting, the five acts and the two event formats. Read the current [event overview](overview.md), [participant guide](participant-guide.md) and [story script](story-script.md).
 
 ## Playable releases
 
-After testing and approval, challenges will be published one at a time in story order.
+All 25 challenges are live. The links below follow the story. On each release page, open **Assets** and choose the ZIP named after the challenge. GitHub’s source archives contain the repository documents. For a first example, follow the [A-1 player instructions](../challenges/act-i/a-1-sadhya-snapshot/README.md).
 
 1. Act I · Vilakku
    - [A-1 · Sadhya Snapshot](https://github.com/JijoShibu/operation-vilakku/releases/tag/a1-v1.0.0)
@@ -39,6 +39,8 @@ After testing and approval, challenges will be published one at a time in story 
    - [E-4 · The Broker’s Invoice](https://github.com/JijoShibu/operation-vilakku/releases/tag/e4-v1.0.0)
    - [E-5 · Velicham — The Light](https://github.com/JijoShibu/operation-vilakku/releases/tag/e5-v1.0.0)
 
-Each challenge release will have a player brief and a verified download. The roadmap will link to each release once it is available.
+## Hosting an event
+
+The local CTFd rehearsal passed for all 25 challenges. Validation on the event host is still pending. Follow the [organizer setup guide](organizer-setup.md) to check the downloads, rehearse scoring or prepare the offline workshop.
 
 [Back to Operation Vilakku](../README.md)
