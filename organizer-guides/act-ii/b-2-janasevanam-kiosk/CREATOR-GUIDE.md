@@ -19,6 +19,6 @@ Make an empty challenge folder with `player-files/` and `organizer-files/`. Put 
 
 ## Package the challenge
 
-ZIP the contents of `player-files/` as `B-2-janasevanam-kiosk-blind-playtest.zip`. Put `START-HERE.html` at the ZIP root. The player inventory is `START-HERE.html`, `migration.html`, `gateway.html`, `identity.html`, `exhibits.html`, `assets/site.css`, and `records/01.html` through `records/06.html`.
+In a fresh folder, ZIP the contents of `player-files/` as `B-2-janasevanam-kiosk.zip`. Put `START-HERE.html` at the ZIP root. The player inventory is `START-HERE.html`, `migration.html`, `gateway.html`, `identity.html`, `exhibits.html`, `assets/site.css`, and `records/01.html` through `records/06.html`.
 
 Extract the ZIP into a new folder, disconnect the network, and follow the [beginner walkthrough](WALKTHROUGH.md). Confirm the final answer is `flag{legacy_login_never_dies}`. Check the local organizer run sheet for the next human test.

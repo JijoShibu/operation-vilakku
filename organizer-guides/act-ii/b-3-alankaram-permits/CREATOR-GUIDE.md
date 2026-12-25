@@ -19,6 +19,6 @@ Make an empty challenge folder with `player-files/` and `organizer-files/`. Put 
 
 ## Package the challenge
 
-ZIP the contents of `player-files/` as `B-3-alankaram-permits-blind-playtest.zip`. Put `START-HERE.html` at the ZIP root. The player inventory is `START-HERE.html`, `permits.html`, `downloads.html`, `custody.html`, `documents.html`, `assets/site.css`, and `records/doc-18.pdf`, `doc-26.pdf`, `doc-35.pdf`, `doc-47.pdf`, and `doc-52.pdf`.
+In a fresh folder, ZIP the contents of `player-files/` as `B-3-alankaram-permits.zip`. Put `START-HERE.html` at the ZIP root. The player inventory is `START-HERE.html`, `permits.html`, `downloads.html`, `custody.html`, `documents.html`, `assets/site.css`, and `records/doc-18.pdf`, `doc-26.pdf`, `doc-35.pdf`, `doc-47.pdf`, and `doc-52.pdf`.
 
 Extract the ZIP into a new folder, disconnect the network, and follow the [beginner walkthrough](WALKTHROUGH.md). Confirm the final answer is `flag{pandal_lights_dot_dot_slash}`. Check the local organizer run sheet for the next human test.

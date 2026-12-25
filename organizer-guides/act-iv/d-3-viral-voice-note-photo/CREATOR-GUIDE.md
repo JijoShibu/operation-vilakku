@@ -42,6 +42,6 @@ Organizer copy. Keep the sources, verification output and answer with the event 
 | Hints | 25, 50 and 75 points |
 | Flag | `flag{pixels_carry_secrets}` |
 | Flag comparison | Case-insensitive on the event platform, as specified in the playbook |
-| Player attachment | `D-3-viral-voice-note-photo-blind-playtest.zip` |
+| Player attachment | `D-3-viral-voice-note-photo.zip` |
 
 The ZIP includes exactly `START-HERE.html` and `ambalam.png`. Keep the original PNG bytes for distribution. A screenshot or a resized copy can lose the embedded note.

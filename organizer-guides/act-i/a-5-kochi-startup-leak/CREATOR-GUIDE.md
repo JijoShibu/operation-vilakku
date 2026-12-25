@@ -19,6 +19,6 @@ Make an empty challenge folder with `player-files/` and `organizer-files/`. Put 
 
 ## Package the challenge
 
-ZIP the contents of `player-files/` as `A-5-kochi-startup-leak-blind-playtest.zip`. Put `START-HERE.html` at the ZIP root. The player inventory is `START-HERE.html`, `company.html`, `evidence.html`, `certificates.html`, `exports.html`, `assets/site.css`, `assets/register.js`, and `records/01.html` through `records/04.html`.
+In a fresh folder, ZIP the contents of `player-files/` as `A-5-kochi-startup-leak.zip`. Put `START-HERE.html` at the ZIP root. The player inventory is `START-HERE.html`, `company.html`, `evidence.html`, `certificates.html`, `exports.html`, `assets/site.css`, `assets/register.js`, and `records/01.html` through `records/04.html`.
 
 Extract the ZIP into a new folder, disconnect the network, and follow the [beginner walkthrough](WALKTHROUGH.md). Confirm the final answer is `flag{vembanad_git_left_open}`. Check the local organizer run sheet for the next human test.

@@ -25,6 +25,6 @@ python organizer-files/build_photo.py --output player-files/sadya.jpg
 
 ## Package the challenge
 
-ZIP the contents of `player-files/` as `A-1-sadhya-snapshot-blind-playtest.zip`. Put `START-HERE.html` at the ZIP root. The player inventory is `START-HERE.html`, `sadya.jpg`, and `east-fort-directory.html`.
+In a fresh folder, ZIP the contents of `player-files/` as `A-1-sadhya-snapshot.zip`. Put `START-HERE.html` at the ZIP root. The player inventory is `START-HERE.html`, `sadya.jpg`, and `east-fort-directory.html`.
 
 Extract the ZIP into a new folder, disconnect the network, and follow the [beginner walkthrough](WALKTHROUGH.md). Confirm the final answer is `flag{ariya_nivaas_sadhya}`. Check the local organizer run sheet for the next human test.
