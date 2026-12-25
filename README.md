@@ -4,18 +4,18 @@ Days before a festival in Kerala, a message warns that the crowd count may fail.
 
 Operation Vilakku is a fictional cybersecurity capture-the-flag event (CTF). Players take the role of investigators, examine supplied evidence, and compare their findings as the case develops across five acts.
 
+All **25 challenges** are available. Start with [A-1 · Sadhya Snapshot](challenges/act-i/a-1-sadhya-snapshot/README.md) or [browse all five acts](docs/release-roadmap.md). Each challenge has its own player ZIP. Extract it and open `START-HERE.html` to play offline.
+
 ## Start here
 
 - [Event overview](docs/overview.md) explains the setting, the five acts, and the two event formats.
 - [Participant guide](docs/participant-guide.md) explains how to get ready and take part.
-- [Release roadmap](docs/release-roadmap.md) explains how the event material will be published.
-- [Opening briefing and act recaps](docs/story-script.md) offers the short version. The recaps and ending are behind spoiler warnings.
+- [Organizer setup](docs/organizer-setup.md) walks you through preparing a two-day CTFd event or a 90-minute offline workshop.
+- [Opening briefing and act recaps](docs/story-script.md) give you the short version. The recaps and ending are behind spoiler warnings.
 - [Complete story script PDF](docs/Operation-Vilakku-Story-Script.pdf) tells all five incidents in 25 scenes, with a closing readout and debrief. Story spoilers begin on page 2.
-
-The foundation release contains the event introduction and story. Playable challenges will be released separately.
 
 Operation Vilakku is a work of fiction set in Kerala. The incident, characters, companies, and records were created for the exercise.
 
 ## Organizer guides (spoilers)
 
-[Walkthroughs and creator guides](organizer-guides/README.md) cover the published organizer material for this CTF. These documents reveal solutions and flags.
+The [guide index](organizer-guides/README.md) has a walkthrough and a creator guide for each of the 25 challenges. **These public guides reveal solutions and flags.**

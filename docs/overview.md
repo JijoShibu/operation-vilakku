@@ -2,7 +2,7 @@
 
 As Painkuni approaches, a warning reaches investigator Anjali Varrier about the software used to manage festival queues. With visitors due to arrive, her team must establish what happened and decide which evidence it can trust.
 
-Operation Vilakku is planned as 25 challenges across five acts. Each act develops the same case and introduces a different way to examine evidence.
+All [25 challenges](release-roadmap.md) are available as offline player ZIPs. Each act develops the same case through five challenges and introduces a different way to examine evidence.
 
 | Act | Skill | What participants practise |
 | --- | --- | --- |
@@ -14,9 +14,9 @@ Operation Vilakku is planned as 25 challenges across five acts. Each act develop
 
 ## Event formats
 
-- **Scoreboard event.** A planned two-day, in-person CTF for individual players. The scoreboard records submissions and points. Players choose from the available challenges, and story briefings follow the five-act order.
-- **Facilitated workshop.** A planned 90-minute session in small groups. A facilitator hands out a short selection of offline exercises. Groups record a finding and the evidence behind it, then discuss the case together.
+- **Scoreboard event.** Over two days, individual players choose challenges in any order. The scoreboard records submissions and points. Organizers tell the story in act order.
+- **Facilitated workshop.** In 90 minutes, groups of two or three work through one short activity from each act. They record a finding and the evidence behind it, then discuss the case together.
 
-Dates, venue details, and sign-up instructions will be shared when an event is scheduled. See the [participant guide](participant-guide.md) for what to bring and the [release roadmap](release-roadmap.md) for publication order.
+Read the [participant guide](participant-guide.md) for what to bring. Your host will provide dates, venue details and sign-up instructions. The [organizer setup guide](organizer-setup.md) covers equipment, timing and rehearsal for both formats.
 
 [Back to Operation Vilakku](../README.md)
