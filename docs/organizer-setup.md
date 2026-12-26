@@ -20,7 +20,7 @@ The public walkthroughs include flags. For teaching, tell players when they may 
 
 ## Prepare the room
 
-Send the [participant guide](participant-guide.md), schedule, rules and support contact in advance. Ask everyone to bring a laptop, charger, current browser with JavaScript, text editor and ZIP extractor. Test local file access with the same permissions players will have.
+Send the [participant guide](participant-guide.md), [equipment and software requirements](participant-requirements.md), schedule, rules and support contact in advance. Tell players which tools the venue supplies. Test local file access with the same permissions players will have.
 
 | Challenge | What to check before the session |
 | --- | --- |
@@ -64,5 +64,7 @@ Prepare one short activity sheet per row below for each group of two or three. U
 You can run the published exercises directly from the verified ZIPs. Some creator guides refer to scripts in `organizer-files/`. Ask the event lead or repository maintainer privately for the matching source bundle. Include the challenge ID, release tag and the filenames listed in the guide.
 
 Confirm the dependencies and working folder with the maintainer. Build in a clean folder, check the player files, and record the new version and checksum before repeating the player tests. Keep source bundles, the configuration register, account details, backups and results in private organizer storage.
+
+For changes to the public edition, follow the [contribution guide](../CONTRIBUTING.md). Use the [release checklist](../templates/release-checklist.md) to compare the final ZIP with the published download before distributing it to players.
 
 [Back to Operation Vilakku](../README.md)

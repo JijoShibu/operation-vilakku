@@ -10,6 +10,7 @@ All **25 challenges** are available. Start with [A-1 · Sadhya Snapshot](challen
 
 - [Event overview](docs/overview.md) explains the setting, the five acts, and the two event formats.
 - [Participant guide](docs/participant-guide.md) explains how to get ready and take part.
+- [Participant requirements](docs/participant-requirements.md) lists the tools for each act and shows how to open your first ZIP.
 - [Organizer setup](docs/organizer-setup.md) walks you through preparing a two-day CTFd event or a 90-minute offline workshop.
 - [Opening briefing and act recaps](docs/story-script.md) give you the short version. The recaps and ending are behind spoiler warnings.
 - [Complete story script PDF](docs/Operation-Vilakku-Story-Script.pdf) tells all five incidents in 25 scenes, with a closing readout and debrief. Story spoilers begin on page 2.
@@ -19,3 +20,7 @@ Operation Vilakku is a work of fiction set in Kerala. The incident, characters, 
 ## Organizer guides (spoilers)
 
 The [guide index](organizer-guides/README.md) has a walkthrough and a creator guide for each of the 25 challenges. **These public guides reveal solutions and flags.**
+
+## Help improve the event
+
+Use the [contribution guide](CONTRIBUTING.md) to report a problem, fix a page or propose a challenge. Maintainers can follow the [release checklist](templates/release-checklist.md) to test and publish a player ZIP.
