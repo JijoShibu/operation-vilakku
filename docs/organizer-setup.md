@@ -15,6 +15,8 @@ The public walkthroughs include flags. For teaching, tell players when they may 
    | Linux | `sha256sum A-1-sadhya-snapshot.zip` |
    | macOS | `shasum -a 256 A-1-sadhya-snapshot.zip` |
 
+   For a batch check, place the downloaded ZIPs and the [SHA-256 manifest](../checksums/SHA256SUMS) in the same folder. Run `sha256sum -c SHA256SUMS` on Linux or `shasum -a 256 -c SHA256SUMS` on macOS. Download all 25 ZIPs for a full check.
+
 3. Match all 64 characters, ignoring letter case. If they differ, check the release tag and download again. Hold back any file that still differs and tell the event lead.
 4. Extract each ZIP into its own folder. Open `START-HERE.html` offline and follow its evidence links on a player laptop. Keep an offline copy of each verified ZIP and its checksum for the help desk.
 
@@ -63,7 +65,7 @@ Prepare one short activity sheet per row below for each group of two or three. U
 
 You can run the published exercises directly from the verified ZIPs. Some creator guides refer to scripts in `organizer-files/`. Ask the event lead or repository maintainer privately for the matching source bundle. Include the challenge ID, release tag and the filenames listed in the guide.
 
-Confirm the dependencies and working folder with the maintainer. Build in a clean folder, check the player files, and record the new version and checksum before repeating the player tests. Keep source bundles, the configuration register, account details, backups and results in private organizer storage.
+Use the [build dependencies guide](build-dependencies.md) to identify the tools and versions to check with the maintainer. Confirm the working folder before running a build. Build in a clean folder, check the player files, and record the new version and checksum before repeating the player tests. Keep source bundles, the configuration register, account details, backups and results in private organizer storage.
 
 For changes to the public edition, follow the [contribution guide](../CONTRIBUTING.md). Use the [release checklist](../templates/release-checklist.md) to compare the final ZIP with the published download before distributing it to players.
 

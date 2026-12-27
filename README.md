@@ -21,6 +21,10 @@ Operation Vilakku is a work of fiction set in Kerala. The incident, characters, 
 
 The [guide index](organizer-guides/README.md) has a walkthrough and a creator guide for each of the 25 challenges. **These public guides reveal solutions and flags.**
 
+## Check your downloads
+
+Use the [SHA-256 manifest](checksums/SHA256SUMS) to check the player ZIPs together. See [organizer setup](docs/organizer-setup.md#check-the-player-files) for the commands.
+
 ## Help improve the event
 
 Use the [contribution guide](CONTRIBUTING.md) to report a problem, fix a page or propose a challenge. Maintainers can follow the [release checklist](templates/release-checklist.md) to test and publish a player ZIP.

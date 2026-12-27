@@ -6,7 +6,7 @@ Organizer copy. This guide gives away the solution.
 
 ## 1. Open the evidence
 
-Extract `D-1-family-group-forward-blind-playtest.zip`. Open `START-HERE.html`, then view `pooram_wishes.jpg`. It shows a Pooram greeting card with an image size of 800 × 520 pixels. The original file is 107,625 bytes. An image's size alone does not prove that another file is present.
+Extract `D-1-family-group-forward.zip`. Open `START-HERE.html`, then view `pooram_wishes.jpg`. It shows a Pooram greeting card with an image size of 800 × 520 pixels. The original file is 107,625 bytes. An image's size alone does not prove that another file is present.
 
 Use the original JPEG in the extracted folder. Saving the picture again in an image editor may drop bytes that come after the visible picture. No credentials, accounts, or internet connection are needed.
 
