@@ -23,11 +23,10 @@ Copy this checklist for each player release. Fill in the details below. Keep pri
 
 ## Review and publish
 
-- [ ] Update the player README with the versioned download URL, extraction steps and checksum. Check the guide index, both guides, roadmap and any changed requirements. Review the public diff for unrelated or private files.
-- [ ] Open the pull request. Test relative links on the branch. Check planned release URLs against the exact tag and filename. Record which links need a live check.
-- [ ] Merge the reviewed PR using **Create a merge commit**. Open the merge commit on `main` and check for GitHub’s green **Verified** badge. Record its full commit ID.
-- [ ] Create the release at the reviewed commit. Use the agreed tag and title. Include the filename, SHA-256, offline start steps and a link to the player README at that tag. Check the notes for duplicate attachments.
-- [ ] Attach only the standalone player ZIP. Review the draft and publish it. GitHub adds its own source archives automatically.
+- [ ] Prepare the player README with the versioned download URL, extraction steps and checksum. Update the [SHA-256 manifest](../checksums/SHA256SUMS), guide index, roadmap and any affected guides or requirements. For a replacement release, update the existing manifest line. Review the public diff for unrelated or private files.
+- [ ] Open the pull request. Run the local checks from the [contribution guide](../CONTRIBUTING.md#run-the-repository-checks). Use the offline check until the release goes live.
+- [ ] After review, create the release at the reviewed commit. Use the agreed tag and title. Include the filename, SHA-256, offline start steps and a link to the player README at that tag. Attach the standalone player ZIP and publish the release. GitHub adds its own source archives automatically.
+- [ ] Run or rerun the PR checks after publication. When both checks pass, merge using **Create a merge commit**. On `main`, check the new run and the green **Verified** badge on the merge commit. Record its full commit ID.
 
 ## Verify as a player
 

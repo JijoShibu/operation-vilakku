@@ -15,6 +15,7 @@ Keep public reports spoiler-free. Send private event data, answers or screenshot
 | Links to both teaching guides and the player ZIP | `organizer-guides/README.md` |
 | Release page for each challenge in story order | [Release roadmap](docs/release-roadmap.md) |
 | Equipment, software or accessibility changes | [Participant requirements](docs/participant-requirements.md) |
+| Checksums for the current player ZIPs | [SHA-256 manifest](checksums/SHA256SUMS) |
 | Standalone player ZIP | **Assets** on the challenge’s GitHub release |
 
 Use the same folder names on both sides. For example, the [A-1 player page](challenges/act-i/a-1-sadhya-snapshot/README.md) uses `act-i/a-1-sadhya-snapshot/`. Preserve existing paths so saved links keep working.
@@ -28,5 +29,18 @@ Use the same folder names on both sides. For example, the [A-1 player page](chal
 5. **Open a pull request into `main`.** Review the file list before pushing. Include the ID, what changed, how you tested it and any release links that will become available at publication. Use relative links for repository pages and check capitalization.
 
 For a player update, use the [release checklist](templates/release-checklist.md) with the maintainer. A local playtest ZIP can contain different instructions from the public edition. Compare the extracted files and test the final release copy before calculating its checksum.
+
+## Run the repository checks
+
+Use Python 3.11 or newer and Git. From the repository root, run:
+
+```sh
+python3 scripts/check_repository.py links
+python3 scripts/check_repository.py checksums
+```
+
+On Windows, replace `python3` with `py -3`. Stage new pages so the link checker can find them in Git's index. The link check covers relative file and directory paths in public navigation pages, including the guide index. The checksum check matches the manifest, player READMEs, guide index and roadmap, then downloads and hashes each public player ZIP. Use `checksums --offline` to check the recorded values without downloading.
+
+GitHub Actions runs both checks on pull requests to `main` and after merges. For a new ZIP, prepare the release at the reviewed commit before merging a PR that switches the public links. The download must be public for the checksum check to pass.
 
 [Back to Operation Vilakku](README.md)
