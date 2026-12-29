@@ -1,0 +1,2 @@
+challenge_id,title,category,difficulty,owner_role,player_brief,tools,release_tag,zip_name,sha256,flag_ref,case_rule,initial,minimum,decay,hint_1_ref,hint_1_cost,hint_2_ref,hint_2_cost,hint_3_ref,hint_3_cost,visibility,review_status
+DEMO-01,The Library Receipt,Practice,Introductory,Practice lead,"Open the sample receipt, then identify its collection desk.",Browser,demo-v0.0.0,DEMO-01-receipt.zip,REPLACE_WITH_VERIFIED_SHA256,DEMO-ANSWER,case-sensitive,300,100,10,DEMO-H1,0,DEMO-H2,25,DEMO-H3,50,hidden,draft

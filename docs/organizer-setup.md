@@ -39,13 +39,10 @@ Send the [participant guide](participant-guide.md), [equipment and software requ
 
 The local CTFd rehearsal passed for all 25 challenges with 22 simulated players. **Event-host validation is pending.** Assign an event lead, scorekeeper and support contact before the rehearsal.
 
-1. **Prepare a private test instance.** Use individual accounts. Set the time zone, start and finish times, registration rules and scoreboard visibility. Create a test player and a separate organizer account. Keep the challenges hidden during setup.
-2. **Stage A-1 first.** Ask the event lead for the approved configuration register through the team’s private channel. Match the challenge ID, release tag, filename and checksum. Enter the title, category and player brief, attach the verified ZIP, then configure the approved answer, case rules, initial and minimum points, decay and three hints in order.
-3. **Try it as a player.** Confirm that a hidden challenge stays hidden. Make it visible in rehearsal, download it and repeat the checksum check. Try an incorrect answer, the approved answer and a duplicate. Only the first correct submission should earn points. Use a second account to check hint order, charges and score changes.
-4. **Check the first hint at zero points.** In the local rehearsal, new players could only buy a hint after scoring. Decide whether the opening hint should be free. Test the chosen rule and explain it to players before the event.
-5. **Repeat for the remaining challenges.** Check five entries in each category from the [event overview](overview.md). Keep challenges independently available. Deliver the story briefings in sequence so players can choose their own starting point.
-6. **Rehearse on the event host.** Have several accounts sign in at once. Check downloads, standings, tie order, the scoreboard freeze and the submission deadline. Restore a private backup on a separate test instance and verify a download and submission there. Record any problems and retest fixes before the event lead signs off.
-7. **Open with a clean scoreboard.** Allow five to seven hours per day. Introduce OSINT and web security on day one, then reverse engineering, forensics and cryptography on day two. Announce the closing time, verify final standings, resolve scoring questions and finish with the story debrief.
+1. Follow the [CTFd setup guide](../event-setup/ctfd/setup-guide.md) to prepare a private instance and stage A-1. The [event setup page](../event-setup/README.md) links to a blank worksheet and a fictional example.
+2. Use the [scoring guide](../event-setup/scoring/scoring-guide.md) to check how later solves affect earlier scores. Choose a [hint policy](../event-setup/scoring/hint-policy.md) and test it with a new player at zero points.
+3. Repeat the player checks across all five acts. Rehearse on the event host, restore a backup on a separate instance and get the event lead's approval before opening a clean scoreboard.
+4. Allow five to seven hours per day. Introduce OSINT and web security on day one, then reverse engineering, forensics and cryptography on day two. Announce the closing time, verify final standings, resolve scoring questions and finish with the story debrief.
 
 ## Run the 90-minute workshop
 
