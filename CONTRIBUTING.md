@@ -15,6 +15,7 @@ Keep public reports spoiler-free. Send private event data, answers or screenshot
 | Links to both teaching guides and the player ZIP | `organizer-guides/README.md` |
 | Release page for each challenge in story order | [Release roadmap](docs/release-roadmap.md) |
 | Equipment, software or accessibility changes | [Participant requirements](docs/participant-requirements.md) |
+| CTFd setup, scoring, hint rules and fictional worksheets | [Event setup](event-setup/README.md) |
 | Checksums for the current player ZIPs | [SHA-256 manifest](checksums/SHA256SUMS) |
 | Standalone player ZIP | **Assets** on the challenge’s GitHub release |
 
@@ -39,7 +40,7 @@ python3 scripts/check_repository.py links
 python3 scripts/check_repository.py checksums
 ```
 
-On Windows, replace `python3` with `py -3`. Stage new pages so the link checker can find them in Git's index. The link check covers relative file and directory paths in public navigation pages, including the guide index. The checksum check matches the manifest, player READMEs, guide index and roadmap, then downloads and hashes each public player ZIP. Use `checksums --offline` to check the recorded values without downloading.
+On Windows, replace `python3` with `py -3`. Stage new pages so the link checker can find them in Git's index. The link check covers relative file and directory paths in public navigation pages, including event setup and the guide index. The checksum check matches the manifest, player READMEs, guide index and roadmap, then downloads and hashes each public player ZIP. Use `checksums --offline` to check the recorded values without downloading.
 
 GitHub Actions runs both checks on pull requests to `main` and after merges. For a new ZIP, prepare the release at the reviewed commit before merging a PR that switches the public links. The download must be public for the checksum check to pass.
 

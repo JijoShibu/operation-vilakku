@@ -31,6 +31,7 @@ def check_links():
         *ROOT.glob("*.md"),
         *(ROOT / "docs").rglob("*.md"),
         *(ROOT / "challenges").rglob("*.md"),
+        *(ROOT / "event-setup").rglob("*.md"),
         *(ROOT / "templates").rglob("*.md"),
         ROOT / "organizer-guides/README.md",
     ]
