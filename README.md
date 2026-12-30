@@ -13,6 +13,7 @@ All **25 challenges** are available. Start with [A-1 · Sadhya Snapshot](challen
 - [Participant requirements](docs/participant-requirements.md) lists the tools for each act and shows how to open your first ZIP.
 - [Organizer setup](docs/organizer-setup.md) walks you through preparing a two-day CTFd event or a 90-minute offline workshop.
 - [CTFd event setup](event-setup/README.md) includes a blank planning sheet, a worked example and checks for points and hints.
+- [Event-day operations](docs/event-day-guide.md) covers opening, support, incidents and results. It links to the readiness checklist and sign-off forms.
 - [Opening briefing and act recaps](docs/story-script.md) give you the short version. The recaps and ending are behind spoiler warnings.
 - [Complete story script PDF](docs/Operation-Vilakku-Story-Script.pdf) tells all five incidents in 25 scenes, with a closing readout and debrief. Story spoilers begin on page 2.
 

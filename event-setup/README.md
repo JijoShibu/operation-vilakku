@@ -13,4 +13,6 @@ Start with **one hidden challenge** on a private CTFd instance. Once a test play
 
 The published packs passed a local CTFd rehearsal. The event host still needs a separate test. For a 90-minute session, use the [offline workshop plan](../docs/organizer-setup.md#run-the-90-minute-workshop).
 
+After staging, use the [event readiness checklist](../templates/event-readiness-checklist.md) to review the host and open the [event-day guide](../docs/event-day-guide.md) for the run of show and incident response.
+
 [Back to organizer setup](../docs/organizer-setup.md) · [Project home](../README.md)

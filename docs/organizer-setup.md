@@ -44,6 +44,8 @@ The local CTFd rehearsal passed for all 25 challenges with 22 simulated players.
 3. Repeat the player checks across all five acts. Rehearse on the event host, restore a backup on a separate instance and get the event lead's approval before opening a clean scoreboard.
 4. Allow five to seven hours per day. Introduce OSINT and web security on day one, then reverse engineering, forensics and cryptography on day two. Announce the closing time, verify final standings, resolve scoring questions and finish with the story debrief.
 
+Use the [event-day guide](event-day-guide.md) to assign staff roles, review launch readiness and close out the results.
+
 ## Run the 90-minute workshop
 
 Prepare one short activity sheet per row below for each group of two or three. Use selected evidence from the verified packs so groups can finish within the time available. Prepare large-print or text alternatives and rehearse once without internet access. A scoreboard is optional.
