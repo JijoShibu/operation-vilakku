@@ -6,6 +6,14 @@ The instructions describe a local rebuild. Reference scripts, templates, verifie
 
 **Organizer guide. Contains build inputs and spoilers.**
 
+## Build prerequisites
+
+- **Build tools.** Python 3 and a browser with JavaScript enabled for local pages.
+- **Inputs.** Use the reference text and browser assets from the matching source bundle. Confirm the input revision with the maintainer before building.
+- **Expected player output.** `E-1-poetry-circle-again.zip`. Extract it and open `START-HERE.html` offline. Use the [player README](../../../challenges/act-v/e-1-poetry-circle-again/README.md) for the approved release and SHA-256.
+
+See [build dependencies](../../../docs/build-dependencies.md) for source access and verification.
+
 ## Create it from scratch
 
 1. **Give the puzzle one job.** The player should read a short Vigenère message and find what the buyer expects to receive. Use the fictional Lantern Verse channel as the link to the first intercept and the Act IV handoff. Write the brief so a player can start here without playing any earlier challenge.

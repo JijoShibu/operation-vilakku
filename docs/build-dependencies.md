@@ -20,7 +20,7 @@ Use the published player ZIPs for an event or workshop. To reproduce a pack, req
 | D-2, D-4 and D-5 | Python 3. D-4 specifies Python 3.10 or newer. D-5 uses the standard SQLite module. |
 | Repository checks | Git and Python 3.11 or newer. The checks use the Python standard library. The checksum check needs internet access to verify the published files. |
 
-Use the matching creator guide and source bundle for exact requirements for any pack. The [participant requirements](participant-requirements.md) cover tools for playing and checking the extracted evidence.
+Use the matching creator guide and source bundle to confirm the requirements for a pack. For a new challenge, use the [challenge creation template](../templates/challenge-creation.md#design-the-exercise) to record the tools, inputs and expected outputs. The [participant requirements](participant-requirements.md) cover tools for playing and checking the extracted evidence.
 
 ## Verify the output
 

@@ -6,6 +6,14 @@ The instructions describe a local rebuild. Reference scripts, templates, verifie
 
 Organizer copy. This guide includes the answer and references to the local build files.
 
+## Build prerequisites
+
+- **Build tools.** Python 3.10 or newer, Android SDK Build-Tools 36.0.0 and Android SDK Platform 36 for the Windows reference build.
+- **Inputs.** Use the matching source bundle and have a ZIP tool and text editor available to inspect the extracted player pack. Confirm the input revision with the maintainer before building.
+- **Expected player output.** `C-3-technicians-app.zip`. Extract it and open `START-HERE.html` offline. Use the [player README](../../../challenges/act-iii/c-3-technicians-app/README.md) for the approved release and SHA-256.
+
+See [build dependencies](../../../docs/build-dependencies.md) for source access and verification.
+
 ## 1. Set up the case
 
 Create a challenge folder with `player-files/` and `organizer-files/`. Inside `organizer-files/`, create `src/apk-assets/field-review/`. Inside `player-files/`, create `assets/` for the local stylesheet.

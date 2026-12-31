@@ -6,6 +6,14 @@ The instructions describe a local rebuild. Reference scripts, templates, verifie
 
 Organizer copy. Keep these files with the event team.
 
+## Build prerequisites
+
+- **Build tools.** Python 3.10 or newer, a text editor and a browser for the offline evidence.
+- **Inputs.** Use the matching source bundle and confirm that the capture and its offline view came from the same build. Confirm the input revision with the maintainer before building.
+- **Expected player output.** `D-4-meter-phones-home.zip`. Extract it and open `START-HERE.html` offline. Use the [player README](../../../challenges/act-iv/d-4-meter-phones-home/README.md) for the approved release and SHA-256.
+
+See [build dependencies](../../../docs/build-dependencies.md) for source access and verification.
+
 ## Recreate the challenge
 
 1. Create a challenge folder with an `organizer-files` subfolder. Copy `build.py` (local reference file), `brief.html` (local reference file), and `verify.py` (local reference file) into it. Use Python 3.10 or later. The build and verifier use the Python standard library.

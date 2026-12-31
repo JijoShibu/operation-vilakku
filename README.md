@@ -30,4 +30,4 @@ Use the [SHA-256 manifest](checksums/SHA256SUMS) to check the player ZIPs togeth
 
 ## Help improve the event
 
-Use the [contribution guide](CONTRIBUTING.md) to report a problem, fix a page or propose a challenge. Maintainers can follow the [release checklist](templates/release-checklist.md) to test and publish a player ZIP.
+Use the [contribution guide](CONTRIBUTING.md) to report a problem or fix a page. For a new exercise, copy the [challenge creation template](templates/challenge-creation.md). Follow the [release checklist](templates/release-checklist.md) to test and publish a player ZIP.

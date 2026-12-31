@@ -8,6 +8,14 @@ The instructions describe a local rebuild. Reference scripts, templates, verifie
 
 This offline adaptation keeps the buyer reveal, the order band and the original flag from the build playbook, pages 55–56. Players review a saved training register with small-number multiplication, then match two fields to a recovered invoice. All entries are fictional.
 
+## Build prerequisites
+
+- **Build tools.** Python 3, a browser and a ZIP tool.
+- **Inputs.** Use the source bundle for the published offline edition and its fictional invoice evidence. Confirm the input revision with the maintainer before building.
+- **Expected player output.** `E-4-brokers-invoice.zip`. Extract it and open `START-HERE.html` offline. Use the [player README](../../../challenges/act-v/e-4-brokers-invoice/README.md) for the approved release and SHA-256.
+
+See [build dependencies](../../../docs/build-dependencies.md) for source access and verification.
+
 ## Create it from scratch
 
 1. **Choose a handoff.** Write down batch **LAMP-17**, desk **Buyer**, status **Cleared**, and freeze **21:25 IST**. Choose **61** and **53** as the sample primes and multiply them to get **3233**. Use the product on the brief and the pair in the register.

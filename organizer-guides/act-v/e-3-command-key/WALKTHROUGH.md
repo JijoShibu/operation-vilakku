@@ -4,7 +4,7 @@
 
 ## Solve it offline in a browser
 
-1. Extract the [player ZIP](../E-3-command-key-blind-playtest.zip). Open **START-HERE.html** in a browser and keep **config.bin** in the same folder. No account, password or internet connection is needed.
+1. Extract the player ZIP. Open **START-HERE.html** in a browser and keep **config.bin** in the same folder. No account, password or internet connection is needed.
 2. Read the **Analyst note**. The original record starts with `[handoff]`. Its first byte is the opening bracket, written as `5B` in hexadecimal.
 3. Open **Optional offline byte reader**. Under **Evidence file**, select the extracted **config.bin**. The first stored byte shown is `FC`.
 4. XOR `FC` with `5B` to get the key `A7`. In an offline calculator with a Programmer mode, choose Hex, enter `FC`, choose XOR, enter `5B`, then press equals. The bit-by-bit result is also shown below.
@@ -39,4 +39,4 @@ for key in range(256):
         print(recovered.decode("ascii"))
 ```
 
-The [full recovered record](plaintext.txt) is available to organizers. A single repeated XOR byte has only 256 possible values. In this record, one known original byte is enough to recover it.
+The full recovered record is available to organizers. A single repeated XOR byte has only 256 possible values. In this record, one known original byte is enough to recover it.

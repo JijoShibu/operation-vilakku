@@ -18,7 +18,7 @@
    Use `py` or `python3` if that is how Python is installed. To use a separate review folder, run `build.py --out ./review` followed by `verify.py --pack-root ./review`.
 
 6. **Verify both solve paths.** Extract the ZIP into a fresh folder and use the browser to preview the bytes and apply the recovered key offline. Also run the 256-key loop from the [walkthrough](WALKTHROUGH.md). Both paths should recover the same record, and only one key should produce the expected header. Test an empty input and a wrong key, and check the narrow layout.
-7. **Prepare the blind test.** Record the ZIP hash on the [run sheet](BLIND-PLAYTEST.md). Share only the ZIP and ask the tester how they found the key and what the record says. The intended time is **8–12 minutes**.
+7. **Prepare the blind test.** Record the ZIP hash on the run sheet. Share only the ZIP and ask the tester how they found the key and what the record says. The intended time is **8–12 minutes**.
 8. **Record the draft event settings.** Use the Cryptography category, dynamic scoring from 300 to 100, and hint costs of 25, 50 and 75. The playbook specifies case-insensitive flag matching. Check the event platform separately when it is ready.
 
 If you change the key, update the walkthrough and rebuild. If you change the record’s opening, update the brief and the verifier’s expected header. Verify the full recovered text and refresh the hashes for the exact ZIP you hand to testers.

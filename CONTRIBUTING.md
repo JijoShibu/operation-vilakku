@@ -23,7 +23,7 @@ Use the same folder names on both sides. For example, the [A-1 player page](chal
 
 ## Make a change
 
-1. **Describe the change.** For a new challenge, agree on an ID, act, title, learning goal and fictional evidence with the maintainer. Explain how someone can play offline and which tools they need.
+1. **Describe the change.** Use the [challenge creation template](templates/challenge-creation.md) to agree on the ID, act, title, learning goal and fictional evidence with the maintainer. Explain how someone can play offline and which tools they need.
 2. **Start a branch from current `main`.** Give it a short name such as `docs/b3-pdf-help`. For a wording fix, edit the affected pages and check their links. A documentation fix alone needs no new player release.
 3. **For a changed pack, work privately first.** Follow [organizer setup](docs/organizer-setup.md) to request any source bundle you need. Keep build tools, handoff kits, private flags, the CTFd register, accounts, backups and test results in private storage.
 4. **Check both audiences.** Read the player brief without the solution. Then have an organizer repeat the exercise with the final evidence and review both teaching guides. Keep solutions in the approved spoiler area. Update the requirements if a tool or accessible alternative changes.
@@ -40,7 +40,7 @@ python3 scripts/check_repository.py links
 python3 scripts/check_repository.py checksums
 ```
 
-On Windows, replace `python3` with `py -3`. Stage new pages so the link checker can find them in Git's index. The link check covers relative file and directory paths in public navigation pages, including event setup and the guide index. The checksum check matches the manifest, player READMEs, guide index and roadmap, then downloads and hashes each public player ZIP. Use `checksums --offline` to check the recorded values without downloading.
+On Windows, replace `python3` with `py -3`. Stage new pages so the link checker can find them in Git's index. The link check covers relative file and directory paths in tracked Markdown, including creator guides and walkthroughs. It also checks section links within and between Markdown pages. Copy section links from rendered GitHub headings and use the exact filename capitalization. The checksum check matches the manifest, player READMEs, guide index and roadmap, then downloads and hashes each public player ZIP. Use `checksums --offline` to check the recorded values without downloading.
 
 GitHub Actions runs both checks on pull requests to `main` and after merges. For a new ZIP, prepare the release at the reviewed commit before merging a PR that switches the public links. The download must be public for the checksum check to pass.
 

@@ -6,6 +6,14 @@ The instructions describe a local rebuild. Reference scripts, templates, verifie
 
 Organizer copy with the build design and answer.
 
+## Build prerequisites
+
+- **Build tools.** Python 3.8 or newer and Clang/LLD with x86-64 ELF support. The reference used Clang 19.0.1.
+- **Inputs.** Use the matching build inputs and have x86-64 Linux or WSL available to check the optional tool. Confirm the input revision with the maintainer before building.
+- **Expected player output.** `C-5-kalari-sequence.zip`. Extract it and open `START-HERE.html` offline. Use the [player README](../../../challenges/act-iii/c-5-kalari-sequence/README.md) for the approved release and SHA-256.
+
+See [build dependencies](../../../docs/build-dependencies.md) for source access and verification.
+
 ## 1. Set the case and choose the answers
 
 Use preservation ID KLR-07, the evidence handoff from C-4 Mudra. Save the two Kalari files at 05:57 IST on 1 July 2026 under MR-04, before the held Deepam DP-284 rollout. Give players that context in the case note so they can begin here. Frame the result as verification of a fictional rehearsal.

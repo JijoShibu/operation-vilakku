@@ -6,6 +6,14 @@ The instructions describe a local rebuild. Reference scripts, templates, verifie
 
 **Organizer guide. Contains build inputs and spoilers.**
 
+## Build prerequisites
+
+- **Build tools.** Python 3 and a browser with JavaScript enabled for local pages.
+- **Inputs.** Use the matching fictional bank evidence and text pages from the offline edition. Confirm the input revision with the maintainer before building.
+- **Expected player output.** `E-2-bank-sms.zip`. Extract it and open `START-HERE.html` offline. Use the [player README](../../../challenges/act-v/e-2-bank-sms/README.md) for the approved release and SHA-256.
+
+See [build dependencies](../../../docs/build-dependencies.md) for source access and verification.
+
 ## Create it from scratch
 
 1. **Write an inert archive extract.** Create a fictional bank and a short account notice. Record the host, path and query fields as separate lines in `sms_blob.txt`. Use a defanged example host such as `emberbank[.]invalid`. Keep the notice free of clickable URLs, personal information or requests for credentials.

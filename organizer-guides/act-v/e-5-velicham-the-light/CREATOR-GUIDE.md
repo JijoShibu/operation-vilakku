@@ -8,6 +8,14 @@ The instructions describe a local rebuild. Reference scripts, templates, verifie
 
 This offline adaptation follows the ending in the build playbook, pages 57–58, and keeps its original flag. The solve uses a review of repeated key settings and reconstruction of fictional saved evidence. The fictional buyer follows E-4. The finale works as a standalone challenge.
 
+## Build prerequisites
+
+- **Build tools.** Python 3, a browser and a ZIP tool.
+- **Inputs.** Use the source bundle for the published offline edition and its fictional event records. Confirm the input revision with the maintainer before building.
+- **Expected player output.** `E-5-velicham-the-light.zip`. Extract it and open `START-HERE.html` offline. Use the [player README](../../../challenges/act-v/e-5-velicham-the-light/README.md) for the approved release and SHA-256.
+
+See [build dependencies](../../../docs/build-dependencies.md) for source access and verification.
+
 ## Create it from scratch
 
 1. **Write the closing message.** Confirm **40,000 profiles** and name **Nireeksha Analytics** as the buyer of the household meter bundle. End with the way everyday bills, photos and meter readings were packaged and sold. Divide the message into three short statements. Divide the receipt into **Your life**, **was the**, and **product**.

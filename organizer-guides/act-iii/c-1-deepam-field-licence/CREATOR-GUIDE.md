@@ -6,6 +6,14 @@ The instructions describe a local rebuild. Reference scripts, templates, verifie
 
 Organizer copy. Contains the rebuild steps, key, flag and build source references.
 
+## Build prerequisites
+
+- **Build tools.** An x86-64 Linux environment, GCC, binutils and Python 3. The browser is used for the local player brief.
+- **Inputs.** Use the source bundle that matches the release tag and run the build from the working folder specified below. Confirm the input revision with the maintainer before building.
+- **Expected player output.** `C-1-deepam-field-licence.zip`. Extract it and open `START-HERE.html` offline. Use the [player README](../../../challenges/act-iii/c-1-deepam-field-licence/README.md) for the approved release and SHA-256.
+
+See [build dependencies](../../../docs/build-dependencies.md) for source access and verification.
+
 ## 1. Define the challenge
 
 - **Lesson** · Read a named function in a small ELF binary, interpret a comparison, then validate the result locally.
