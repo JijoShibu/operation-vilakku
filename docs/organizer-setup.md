@@ -48,17 +48,7 @@ Use the [event-day guide](event-day-guide.md) to assign staff roles, review laun
 
 ## Run the 90-minute workshop
 
-Prepare one short activity sheet per row below for each group of two or three. Use selected evidence from the verified packs so groups can finish within the time available. Prepare large-print or text alternatives and rehearse once without internet access. A scoreboard is optional.
-
-| Minutes | Activity | What to hand out or ask |
-| --- | --- | --- |
-| 0–10 | Opening | Read the briefing. Ask groups to record one finding and one supporting detail per activity. |
-| 10–24 | A-4 · Bus Stand Recording | Prepared spectrogram and timetable |
-| 24–37 | B-5 · Kollavarsham Reports | Selected offline report records |
-| 37–49 | C-1 · Deepam Field Licence | Annotated software excerpt for discussion |
-| 49–62 | D-2 · The Akshaya Centre Log | A readable log extract |
-| 62–77 | E-2 · The Bank SMS | The message and a printed decoding card |
-| 77–90 | Debrief | Ask which detail changed each group’s conclusion. Read the closing scene. |
+Use the [workshop materials](../event-setup/workshop/README.md) to prepare five short activities for groups of two or three. The facilitator guide has the full timetable and lists the evidence to prepare. Give each group a worksheet and rehearse once with the network off.
 
 ## When you need to rebuild a pack
 

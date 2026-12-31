@@ -11,7 +11,7 @@ Start with **one hidden challenge** on a private CTFd instance. Once a test play
 
 **Choose the edition before you start.** The public guides reveal answers. For teaching, tell players when they can consult them and ask for evidence with each finding. For a contest that needs unseen answers, use fresh private evidence and answers. Verify that edition against its own approved checksums.
 
-The published packs passed a local CTFd rehearsal. The event host still needs a separate test. For a 90-minute session, use the [offline workshop plan](../docs/organizer-setup.md#run-the-90-minute-workshop).
+The published packs passed a local CTFd rehearsal. The event host still needs a separate test. For a 90-minute session, use the [offline workshop materials](workshop/README.md).
 
 After staging, use the [event readiness checklist](../templates/event-readiness-checklist.md) to review the host and open the [event-day guide](../docs/event-day-guide.md) for the run of show and incident response.
 
