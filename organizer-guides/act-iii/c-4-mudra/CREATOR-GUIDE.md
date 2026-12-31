@@ -6,6 +6,14 @@ The instructions describe a local rebuild. Reference scripts, templates, verifie
 
 Organizer copy with the answer and build instructions.
 
+## Build prerequisites
+
+- **Build tools.** Python 3.8 or newer and Clang/LLD with x86-64 ELF support. The reference used Clang 19.0.1.
+- **Inputs.** Use the matching build inputs and have x86-64 Linux or WSL available for the optional player checker. Confirm the input revision with the maintainer before building.
+- **Expected player output.** `C-4-mudra.zip`. Extract it and open `START-HERE.html` offline. Use the [player README](../../../challenges/act-iii/c-4-mudra/README.md) for the approved release and SHA-256.
+
+See [build dependencies](../../../docs/build-dependencies.md) for source access and verification.
+
 ## 1. Set up the case
 
 Write a short brief and a separate preservation note for Deepam Power’s held Field Licence 3.4.1 rollout. Use DP-284, channel Kurinji, case MR-04, and the FR-18 review from C-3. Mudra was saved at 05:52 IST on 1 July 2026, before the planned 06:00 rollout. Make the brief standalone so players can start here. Record the preserved library as a companion from the wider evidence bundle.

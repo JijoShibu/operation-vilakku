@@ -6,6 +6,14 @@ The instructions describe a local rebuild. Reference scripts, templates, verifie
 
 Organizer copy. Keep the sources, verification output and answer with the event team.
 
+## Build prerequisites
+
+- **Build tools.** Python 3.12, Pillow 13.0.0 and a browser for the local evidence.
+- **Inputs.** Keep the matching image and font inputs with the source bundle. Confirm the input revision with the maintainer before building.
+- **Expected player output.** `D-3-viral-voice-note-photo.zip`. Extract it and open `START-HERE.html` offline. Use the [player README](../../../challenges/act-iv/d-3-viral-voice-note-photo/README.md) for the approved release and SHA-256.
+
+See [build dependencies](../../../docs/build-dependencies.md) for source access and verification.
+
 ## Build inputs
 
 - `build.py` creates the original illustration, the fixed case evidence, and the final ZIP.

@@ -6,6 +6,14 @@ The instructions describe a local rebuild. Reference scripts, templates, verifie
 
 Organizer copy. See the [beginner walkthrough](WALKTHROUGH.md) for the flag and the local organizer run sheet for scoring, hints, and the blind test.
 
+## Build prerequisites
+
+- **Build tools.** Python 3 with Pillow and a browser. The reference used Pillow 13.0.0.
+- **Inputs.** Keep the original font files with the source bundle so generated evidence images use the reference layout. Confirm the input revision with the maintainer before building.
+- **Expected player output.** `D-1-family-group-forward.zip`. Extract it and open `START-HERE.html` offline. Use the [player README](../../../challenges/act-iv/d-1-family-group-forward/README.md) for the approved release and SHA-256.
+
+See [build dependencies](../../../docs/build-dependencies.md) for source access and verification.
+
 ## 1. Lay out the challenge
 
 Use Act IV exhibit NZ-01 to show what the reopened case found six weeks after the rollout stopped. The exercise teaches how a viewer and an archive tool can interpret different parts of the same local file. A new player can solve it without earlier flags or credentials.

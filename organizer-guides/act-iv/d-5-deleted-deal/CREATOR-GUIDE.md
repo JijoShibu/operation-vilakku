@@ -8,6 +8,14 @@ The instructions describe a local rebuild. Reference scripts, templates, verifie
 
 D-5 is the last case in Act IV. It connects D-4’s outbound batch **NZ04-005** to an agreed price and an encrypted channel that leads into Act V. The evidence is a new SQLite database populated with invented chat records. It requires Python 3 with the standard **sqlite3** module to build.
 
+## Build prerequisites
+
+- **Build tools.** Python 3 with its standard SQLite module, a browser and a ZIP tool that opens nested archives.
+- **Inputs.** Use the matching source bundle and keep the exported evidence together when packaging. Confirm the input revision with the maintainer before building.
+- **Expected player output.** `D-5-deleted-deal.zip`. Extract it and open `START-HERE.html` offline. Use the [player README](../../../challenges/act-iv/d-5-deleted-deal/README.md) for the approved release and SHA-256.
+
+See [build dependencies](../../../docs/build-dependencies.md) for source access and verification.
+
 ## 1. Set up the sources and output
 
 1. Create a challenge folder with an **organizer-files** subfolder.

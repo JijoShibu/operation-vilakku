@@ -6,6 +6,14 @@ The instructions describe a local rebuild. Reference scripts, templates, verifie
 
 Organizer copy. The steps and sample records reveal the solution.
 
+## Build prerequisites
+
+- **Build tools.** A UTF-8 editor, a browser and a ZIP tool. The reference packaging instructions use Windows PowerShell.
+- **Inputs.** Use the offline portal files and fictional report evidence described below. Confirm the input revision with the maintainer before building.
+- **Expected player output.** `B-5-kollavarsham-reports.zip`. Extract it and open `START-HERE.html` offline. Use the [player README](../../../challenges/act-ii/b-5-kollavarsham-reports/README.md) for the approved release and SHA-256.
+
+See [build dependencies](../../../docs/build-dependencies.md) for source access and verification.
+
 ## 1. Set up the folders
 
 Create a local folder named `12-kollavarsham-reports`. Inside, create `player-files` and `organizer-files`. Add `assets`, `reports`, and `notes` inside `player-files`. Use a text editor and save the pages as UTF-8. A browser can open the finished files directly.

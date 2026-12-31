@@ -6,6 +6,14 @@ The instructions describe a local rebuild. Reference scripts, templates, verifie
 
 Organizer copy. Rebuild the fictional offline version in a fresh folder. The [current player brief (in the player ZIP)](https://github.com/JijoShibu/operation-vilakku/releases/download/a5-v1.0.0/A-5-kochi-startup-leak.zip) and its linked records show the finished layout.
 
+## Build prerequisites
+
+- **Build tools.** A UTF-8 editor, a browser for local HTML and a ZIP tool.
+- **Inputs.** Use the saved fictional evidence with the matching local pages, including the certificate-search view. Confirm the input revision with the maintainer before building.
+- **Expected player output.** `A-5-kochi-startup-leak.zip`. Extract it and open `START-HERE.html` offline. Use the [player README](../../../challenges/act-i/a-5-kochi-startup-leak/README.md) for the approved release and SHA-256.
+
+See [build dependencies](../../../docs/build-dependencies.md) for source access and verification.
+
 ## Start the build
 
 Make an empty challenge folder with `player-files/` and `organizer-files/`. Put player pages and their assets in the first folder. Use UTF-8 for text files and relative links between pages. Use the organizer folder for recipes, answers, hints and test records.

@@ -6,6 +6,14 @@ The instructions describe a local rebuild. Reference scripts, templates, verifie
 
 Organizer copy. Rebuild the fictional offline version in a fresh folder. The [current player brief (in the player ZIP)](https://github.com/JijoShibu/operation-vilakku/releases/download/a4-v1.0.0/A-4-bus-stand-recording.zip) and its linked records show the finished layout.
 
+## Build prerequisites
+
+- **Build tools.** Python 3 with Pillow, a browser, and an offline WAV viewer with a spectrogram display.
+- **Inputs.** Keep the reference audio, timetable inputs and font files with the organizer's source bundle. Confirm the input revision with the maintainer before building.
+- **Expected player output.** `A-4-bus-stand-recording.zip`. Extract it and open `START-HERE.html` offline. Use the [player README](../../../challenges/act-i/a-4-bus-stand-recording/README.md) for the approved release and SHA-256.
+
+See [build dependencies](../../../docs/build-dependencies.md) for source access and verification.
+
 ## Start the build
 
 Make an empty challenge folder with `player-files/` and `organizer-files/`. Put player pages and their assets in the first folder. Use UTF-8 for text files and relative links between pages. Use the organizer folder for recipes, answers, hints and test records.

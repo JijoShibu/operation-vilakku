@@ -6,6 +6,14 @@ The instructions describe a local rebuild. Reference scripts, templates, verifie
 
 Organizer copy. Includes the intended answer and references to the local build sources.
 
+## Build prerequisites
+
+- **Build tools.** CPython 3.10 and a browser for the local pages. The reference used CPython 3.10.11.
+- **Inputs.** Use the source bundle matching the release tag, including the reference build and verification scripts. Confirm the input revision with the maintainer before building.
+- **Expected player output.** `C-2-chingam-sync.zip`. Extract it and open `START-HERE.html` offline. Use the [player README](../../../challenges/act-iii/c-2-chingam-sync/README.md) for the approved release and SHA-256.
+
+See [build dependencies](../../../docs/build-dependencies.md) for source access and verification.
+
 ## 1. Define the lesson and story
 
 - **Lesson** · Use Python bytecode to reconstruct a value assembled from pieces, then use an issue and replay journal to show that it stayed in use past a planned replacement.

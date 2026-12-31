@@ -6,6 +6,14 @@ The instructions describe a local rebuild. Reference scripts, templates, verifie
 
 Organizer copy. See the [walkthrough](WALKTHROUGH.md) for the answer and the local organizer run sheet for hints, scoring, and checksums.
 
+## Build prerequisites
+
+- **Build tools.** Python 3, a browser and a text editor for the exported logs.
+- **Inputs.** Use the reference log and evidence inputs from the organizer's source bundle. Confirm the input revision with the maintainer before building.
+- **Expected player output.** `D-2-akshaya-centre-log.zip`. Extract it and open `START-HERE.html` offline. Use the [player README](../../../challenges/act-iv/d-2-akshaya-centre-log/README.md) for the approved release and SHA-256.
+
+See [build dependencies](../../../docs/build-dependencies.md) for source access and verification.
+
 ## 1. Set up the challenge
 
 Use Act IV exhibit NZ-02 to show a records export through a fictional e-service counter after the discovery in D-1. Give players the counter hours, time zone, log field meanings, and flag-format rule. Make it playable on its own.

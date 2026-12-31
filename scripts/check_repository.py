@@ -3,13 +3,16 @@
 
 import argparse
 from concurrent.futures import ThreadPoolExecutor
+from functools import cache
 import hashlib
-from pathlib import Path
+from html import unescape
+from pathlib import Path, PurePosixPath
 from posixpath import normpath
 import re
 import subprocess
 import sys
 import time
+import unicodedata
 from urllib.error import HTTPError, URLError
 from urllib.parse import unquote, urlsplit
 from urllib.request import Request, urlopen
@@ -17,39 +20,132 @@ from urllib.request import Request, urlopen
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "checksums/SHA256SUMS"
 RELEASES = "https://github.com/JijoShibu/operation-vilakku/releases"
-LINK = re.compile(r"(?<!\\)\]\(\s*<?([^\s<>()]+)>?(?=\s|\))")
-CODE = re.compile(r"(?ms)^\s*(?:`{3,}|~{3,}).*?^\s*(?:`{3,}|~{3,})[ \t]*$|`[^`\n]*`")
+DESTINATION = r"(?:<([^<>\n]+)>|((?:\\[()]|\([^()\s]*\)|[^<>()\s])+))"
+INLINE_LINK = re.compile(r"(?<!\\)\]\(\s*" + DESTINATION + r"(?=\s|\))")
+REFERENCE = re.compile(r"(?m)^ {0,3}\[[^\]\n]+\]:[ \t]*" + DESTINATION)
+FENCE = re.compile(r"^ {0,3}(\x60{3,}|~{3,})(.*)$")
+INLINE_CODE = re.compile(r"(?<!\x60)(\x60+)(?!\x60)(.+?)(?<!\x60)\1(?!\x60)")
+ATX_HEADING = re.compile(r"^ {0,3}#{1,6}[ \t]+(.+?)(?:[ \t]+#+)?[ \t]*$")
+SETEXT_HEADING = re.compile(r"^ {0,3}(?:=+|-+)[ \t]*$")
+CUSTOM_ANCHOR = re.compile(r"""\s(?:name|id)\s*=\s*(["'])(.*?)\1""", re.I)
+
+
+def markdown_lines(source):
+    """Keep line numbers while removing comments and fenced code examples."""
+    marker = ""
+    in_comment = False
+    for line in source.splitlines():
+        fence = FENCE.match(line)
+        if marker:
+            if fence and fence[1].startswith(marker) and not fence[2].strip():
+                marker = ""
+            yield ""
+            continue
+        if fence and not in_comment:
+            marker = fence[1]
+            yield ""
+            continue
+        if in_comment:
+            _, close, line = line.partition("-->")
+            in_comment = not close
+        line = re.sub(r"<!--.*?-->", "", line)
+        line, opening, _ = line.partition("<!--")
+        in_comment = in_comment or bool(opening)
+        yield line
+
+
+def destinations(source):
+    # Mask link examples in inline code while keeping surrounding Markdown.
+    content = "\n".join(
+        INLINE_CODE.sub(lambda match: " " * len(match[0]), line)
+        for line in markdown_lines(source)
+    )
+    for pattern in (INLINE_LINK, REFERENCE):
+        for match in pattern.finditer(content):
+            target = unescape(re.sub(r"\\([()])", r"\1", match[1] or match[2]))
+            yield content.count("\n", 0, match.start()) + 1, target
 
 
 def links(path):
-    # The navigation pages use inline Markdown links. Skip examples in code.
-    return LINK.findall(CODE.sub("", path.read_text(encoding="utf-8")))
+    return [target for _, target in destinations(path.read_text(encoding="utf-8"))]
+
+
+def heading_texts(lines):
+    previous = ""
+    for line in lines:
+        heading = ATX_HEADING.match(line)
+        if heading:
+            yield heading[1]
+            previous = ""
+        elif SETEXT_HEADING.fullmatch(line):
+            if previous:
+                yield previous
+            previous = ""
+        else:
+            # Support plain Setext headings as well as the repository's ATX headings.
+            previous = line.strip() if not re.match(r"^(?: {4}|\t| {0,3}[-*+>#|])", line) else ""
+
+
+def markdown_anchors(source):
+    lines = list(markdown_lines(source))
+    headings = set()
+    for heading in heading_texts(lines):
+        heading = INLINE_CODE.sub(r"\2", heading)
+        heading = re.sub(r"!?\[([^\]]+)\](?:\([^)]*\)|\[[^\]]*\])", r"\1", heading)
+        heading = unescape(re.sub(r"<[^>]+>", "", heading)).strip().lower()
+        heading = re.sub(r"(?<!\w)_{1,3}(\w(?:.*?\w)?)_{1,3}(?!\w)", r"\1", heading)
+        base = "".join(
+            "-" if char == " " else char
+            for char in heading
+            if char in " -_" or unicodedata.category(char)[0] in "LMN"
+        )
+        anchor, suffix = base, 0
+        while anchor in headings:
+            suffix += 1
+            anchor = f"{base}-{suffix}"
+        headings.add(anchor)
+    for line in lines:
+        for tag in re.findall(r"<a\b[^>]*>", INLINE_CODE.sub("", line), re.I):
+            headings.update(unescape(value) for _, value in CUSTOM_ANCHOR.findall(tag))
+    return headings
 
 
 def check_links():
-    pages = [
-        *ROOT.glob("*.md"),
-        *(ROOT / "docs").rglob("*.md"),
-        *(ROOT / "challenges").rglob("*.md"),
-        *(ROOT / "event-setup").rglob("*.md"),
-        *(ROOT / "templates").rglob("*.md"),
-        ROOT / "organizer-guides/README.md",
-    ]
     tracked = subprocess.check_output(["git", "ls-files", "-z"], cwd=ROOT).decode("utf-8")
-    files = [Path(path) for path in tracked.split("\0") if path]
-    targets = {path.as_posix() for file in files for path in (file, *file.parents)}
-    checked = 0
-    for page in sorted(set(pages)):
-        for target in links(page):
+    files = set(tracked.split("\0")) - {""}
+    directories = {parent.as_posix() for name in files for parent in PurePosixPath(name).parents}
+    pages = sorted(name for name in files if name.lower().endswith(".md"))
+
+    @cache
+    def anchors(page):
+        return markdown_anchors((ROOT / page).read_text(encoding="utf-8"))
+
+    paths_checked = anchors_checked = 0
+    errors = []
+    for page in pages:
+        for line, target in destinations((ROOT / page).read_text(encoding="utf-8")):
             url = urlsplit(target)
-            if url.scheme or url.netloc or not url.path:
+            if url.scheme or url.netloc:
                 continue
-            folder = page.parent.relative_to(ROOT).as_posix()
-            path = normpath(f"{folder}/{unquote(url.path)}")
-            if url.path.startswith("/") or path not in targets:
-                raise ValueError(f"{page.relative_to(ROOT)} has a broken or untracked link: {target}")
-            checked += 1
-    print(f"{checked} relative paths checked in {len(set(pages))} navigation pages.")
+            link_path = unquote(url.path)
+            folder = PurePosixPath(page).parent.as_posix()
+            path = normpath(f"{folder}/{link_path}") if link_path else page
+            location = f"{page}:{line}"
+            if link_path.startswith("/") or (path not in files and path not in directories):
+                errors.append(f"{location} has a broken or untracked link: {target}")
+                continue
+            paths_checked += bool(link_path)
+            if not url.fragment:
+                continue
+            if path in directories:
+                path = normpath(f"{path}/README.md")
+            if path.lower().endswith(".md"):
+                if path not in files or unquote(url.fragment) not in anchors(path):
+                    errors.append(f"{location} has a missing Markdown anchor: {target}")
+                anchors_checked += 1
+    if errors:
+        raise ValueError("\n".join(errors))
+    print(f"{paths_checked} relative paths and {anchors_checked} anchors checked in {len(pages)} Markdown files.")
 
 
 def read_manifest():
