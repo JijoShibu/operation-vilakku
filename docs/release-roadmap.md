@@ -1,5 +1,7 @@
 # Release roadmap
 
+For changes to the guides, event setup and repository tools, see the [changelog](../CHANGELOG.md).
+
 ## Foundation
 
 [Foundation v0.1.0](https://github.com/JijoShibu/operation-vilakku/releases/tag/v0.1.0) introduced the setting, the five acts and the two event formats. Read the current [event overview](overview.md), [participant guide](participant-guide.md) and [story script](story-script.md).
