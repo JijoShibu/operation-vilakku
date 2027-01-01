@@ -1,5 +1,7 @@
 # Contributing to Operation Vilakku
 
+Read the [reuse terms](REUSE.md) before bringing in existing material. Include the source and any required credit for material you have permission to contribute.
+
 ## Report a problem
 
 Include the challenge ID, release tag, filename, what you tried and what you expected to happen. For a display problem, include your browser and operating system. A report such as “B-3, Windows, Edge, the second PDF opens but I can’t select text with the keyboard” gives the maintainer a way to reproduce it.
@@ -27,7 +29,7 @@ Use the same folder names on both sides. For example, the [A-1 player page](chal
 2. **Start a branch from current `main`.** Give it a short name such as `docs/b3-pdf-help`. For a wording fix, edit the affected pages and check their links. A documentation fix alone needs no new player release.
 3. **For a changed pack, work privately first.** Follow [organizer setup](docs/organizer-setup.md) to request any source bundle you need. Keep build tools, handoff kits, private flags, the CTFd register, accounts, backups and test results in private storage.
 4. **Check both audiences.** Read the player brief without the solution. Then have an organizer repeat the exercise with the final evidence and review both teaching guides. Keep solutions in the approved spoiler area. Update the requirements if a tool or accessible alternative changes.
-5. **Open a pull request into `main`.** Review the file list before pushing. Include the ID, what changed, how you tested it and any release links that will become available at publication. Use relative links for repository pages and check capitalization.
+5. **Open a pull request into `main`.** Review the file list before pushing. Include the ID, what changed, how you tested it and any release links that will become available at publication. Add changes that affect players or organizers under [Unreleased in the changelog](CHANGELOG.md#unreleased). Use relative links for repository pages and check capitalization.
 
 For a player update, use the [release checklist](templates/release-checklist.md) with the maintainer. A local playtest ZIP can contain different instructions from the public edition. Compare the extracted files and test the final release copy before calculating its checksum.
 
